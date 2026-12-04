@@ -2,6 +2,8 @@
 
 Open [the three-page wiring diagram](docs/wiring.drawio) in Draw.io Desktop or diagrams.net. Open [air_node.ino](arduino/air_node/air_node.ino) in Arduino IDE and run [the gateway](gateway/run.py) on the Raspberry Pi 5. The previous SCD40 project is in the sibling `archived-scd40` folder.
 
+<img width="480" height="270" alt="image" src="https://github.com/user-attachments/assets/4272f71d-0b1b-4191-acc7-a1d8bd81066e" />
+
 ## What runs where
 
 | Platform | Hardware and responsibility |
